@@ -1,0 +1,198 @@
+[
+ {
+  "name": "Water to store",
+  "unit": "L",
+  "fields": [
+   {
+    "label": "People",
+    "default": 4.0
+   },
+   {
+    "label": "Days",
+    "default": 3.0
+   },
+   {
+    "label": "Litres per person/day",
+    "default": 4.0
+   }
+  ],
+  "expr": "a*b*c"
+ },
+ {
+  "name": "Food cover from stored calories",
+  "unit": "days",
+  "fields": [
+   {
+    "label": "Stored calories (kcal)",
+    "default": 48000.0
+   },
+   {
+    "label": "People",
+    "default": 4.0
+   },
+   {
+    "label": "kcal per person/day",
+    "default": 2000.0
+   }
+  ],
+  "expr": "a/(b*c)"
+ },
+ {
+  "name": "Kit completeness",
+  "unit": "% ready",
+  "fields": [
+   {
+    "label": "Items ready",
+    "default": 34.0
+   },
+   {
+    "label": "Items on list",
+    "default": 48.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Battery runtime",
+  "unit": "hours",
+  "fields": [
+   {
+    "label": "Battery (Wh)",
+    "default": 500.0
+   },
+   {
+    "label": "Load (W)",
+    "default": 65.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Solar recharge time",
+  "unit": "hours of sun",
+  "fields": [
+   {
+    "label": "Battery (Wh)",
+    "default": 500.0
+   },
+   {
+    "label": "Panel (W)",
+    "default": 100.0
+   },
+   {
+    "label": "Efficiency (%)",
+    "default": 75.0
+   }
+  ],
+  "expr": "a/(b*c/100)"
+ },
+ {
+  "name": "Cash reserve target",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Daily essentials (\u20ac)",
+    "default": 60.0
+   },
+   {
+    "label": "Days",
+    "default": 14.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Medication cover",
+  "unit": "days",
+  "fields": [
+   {
+    "label": "Doses stored",
+    "default": 90.0
+   },
+   {
+    "label": "Doses per day",
+    "default": 3.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Evacuation fuel range",
+  "unit": "km",
+  "fields": [
+   {
+    "label": "Fuel in tank (L)",
+    "default": 35.0
+   },
+   {
+    "label": "Consumption (L/100km)",
+    "default": 7.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Generator fuel cover",
+  "unit": "days",
+  "fields": [
+   {
+    "label": "Fuel stored (L)",
+    "default": 40.0
+   },
+   {
+    "label": "Use (L/hour)",
+    "default": 1.2
+   },
+   {
+    "label": "Hours run per day",
+    "default": 6.0
+   }
+  ],
+  "expr": "a/(b*c)"
+ },
+ {
+  "name": "Pet food cover",
+  "unit": "days",
+  "fields": [
+   {
+    "label": "Pet food stored (kg)",
+    "default": 6.0
+   },
+   {
+    "label": "Use per day (kg)",
+    "default": 0.4
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Document copies ready",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Documents copied",
+    "default": 9.0
+   },
+   {
+    "label": "Documents needed",
+    "default": 12.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Check-in contacts each",
+  "unit": "contacts/person",
+  "fields": [
+   {
+    "label": "People on contact list",
+    "default": 12.0
+   },
+   {
+    "label": "Household members",
+    "default": 4.0
+   }
+  ],
+  "expr": "a/b"
+ }
+]
